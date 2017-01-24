@@ -9,3 +9,7 @@
 
 # Choses à voir :
 
+1. Scénario utilisateur et tests d'acceptation => A111 et A124.
+2. Base de données => A122 (Contient le schéma de la base de données).
+3. Gestion des ressources (screen, kanban) => A141.
+4. 
